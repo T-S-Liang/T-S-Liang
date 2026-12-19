@@ -6,8 +6,8 @@
   [![X (Twitter)](https://img.shields.io/badge/X-333333?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tsliang57)
   
 ## About Me
-- 🎓 I'm currently a Ph.D. student at the Department of Electrical and Computer Engineering, The University of Hong Kong.
-- 🌱 I’m interested in Computer Vision, Representation Learning, and Generative Models.
+- 🎓 I'm currently a Ph.D. Student at The University of Hong Kong.
+- 🌱 I’m interested in Representation Learning, Generative Models, and Embodied AI.
 - 📮 Reach me by sliang57@connect.hku.hk & tsliang2001@gmail.com
 
 ## GitHub Stats
